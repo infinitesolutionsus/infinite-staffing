@@ -31,14 +31,13 @@ const sectionLinks = [
 ];
 
 const highlights = [
-    { value: '100%', label: 'Board review pass rate' },
     { value: '8', label: 'Self-paced study modules' },
     { value: '3–6', label: 'Months to complete' },
     { value: 'SoCal', label: 'Guaranteed clinical placement' },
 ];
 
 const differentiators = [
-    'A proven Board Review Program with a 100% pass rate',
+    'A proven Board Review Program',
     'Flexible, self-paced study modules designed for busy professionals',
     'Weekly board review sessions (live and recorded) with expert faculty',
     'Guaranteed placement at one of our clinical affiliates in Southern California to complete your ARRT-required examinations',
@@ -124,7 +123,6 @@ const packages = [
 ];
 
 const whyChoose = [
-    '100% Board Exam Pass Rate (proven track record)',
     'Partnerships with top clinical affiliates for guaranteed placement',
     'Accredited, proprietary curriculum designed with working professionals in mind',
     'Expert faculty with real-world experience across multiple imaging modalities',
@@ -259,7 +257,7 @@ export default function CtProgram() {
 
             <section id="overview" className="bg-white py-24 sm:py-28">
                 <Container>
-                    <dl className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+                    <dl className="grid gap-4 sm:grid-cols-3">
                         {highlights.map((highlight) => (
                             <div
                                 key={highlight.label}
