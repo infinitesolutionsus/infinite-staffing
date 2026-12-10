@@ -1,6 +1,5 @@
 import {
     ArrowRight,
-    Award,
     BookOpenCheck,
     Building2,
     GraduationCap,
@@ -89,7 +88,6 @@ const pillars = [
 ];
 
 const stats = [
-    { value: '100%', label: 'Board review pass rate' },
     { value: '25+', label: 'Years of radiology leadership' },
     { value: '10+', label: 'Imaging modalities staffed' },
     { value: '8+', label: 'SoCal clinical affiliates' },
@@ -154,19 +152,6 @@ export default function Home() {
                                 className="aspect-[4/3] w-full object-cover"
                             />
                         </div>
-                        <div className="absolute -bottom-8 -left-4 flex items-center gap-4 rounded-2xl bg-white p-4 shadow-xl sm:-left-8">
-                            <div className="flex size-12 items-center justify-center rounded-xl bg-brand-50 text-brand-600">
-                                <Award className="size-6" />
-                            </div>
-                            <div>
-                                <p className="font-display text-2xl font-extrabold text-navy-950">
-                                    100%
-                                </p>
-                                <p className="text-sm text-slate-500">
-                                    Board review pass rate
-                                </p>
-                            </div>
-                        </div>
                         <div className="absolute -top-6 -right-2 hidden items-center gap-3 rounded-2xl bg-white/95 px-4 py-3 shadow-xl backdrop-blur sm:flex">
                             <Building2 className="size-5 text-brand-600" />
                             <p className="text-sm font-semibold text-navy-950">
@@ -180,7 +165,7 @@ export default function Home() {
             {/* Stats */}
             <section className="relative z-10 -mt-10">
                 <Container>
-                    <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-slate-200 shadow-xl shadow-navy-950/5 lg:grid-cols-4">
+                    <dl className="grid grid-cols-1 gap-px overflow-hidden rounded-2xl bg-slate-200 shadow-xl shadow-navy-950/5 sm:grid-cols-3">
                         {stats.map((stat) => (
                             <div
                                 key={stat.label}
