@@ -33,7 +33,7 @@ return [
      * people to register. Set per environment so links work end to end.
      */
     'infinite_learning' => [
-        'url' => rtrim(env('INFINITE_LEARNING_URL', 'https://infinite-learning.test'), '/'),
+        'url' => rtrim((string) env('INFINITE_LEARNING_URL', 'https://infinite-learning.test'), '/'),
     ],
 
     'slack' => [
